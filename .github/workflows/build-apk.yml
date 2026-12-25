@@ -17,5 +17,5 @@ jobs:
         run: ./gradlew testDebugUnitTest assembleDebug
       - uses: actions/upload-artifact@v4
         with:
-          name: CongCuMang-debug-apk
+          name: IP-Net-Tools-debug-apk
           path: app/build/outputs/apk/debug/*.apk

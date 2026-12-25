@@ -38,7 +38,7 @@ object OuiStore {
             val tmp = File(dir(ctx), "$name.part")
             val c = URL(src).openConnection() as HttpURLConnection
             c.connectTimeout = 15000; c.readTimeout = 30000
-            c.setRequestProperty("User-Agent", "CongCuMang/0.1")
+            c.setRequestProperty("User-Agent", "IPNetTools/0.1")
             try {
                 if (c.responseCode != 200) { if (name == "oui.csv") error("IEEE trả lỗi ${c.responseCode}") else continue }
                 c.inputStream.use { inp -> tmp.outputStream().use { inp.copyTo(it) } }

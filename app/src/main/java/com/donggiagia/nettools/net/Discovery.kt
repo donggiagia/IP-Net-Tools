@@ -105,7 +105,7 @@ object Discovery {
     fun httpGet(url: String, maxBytes: Int = 16 * 1024, timeoutMs: Int = 1500): HttpResult {
         val c = URL(url).openConnection() as HttpURLConnection
         c.connectTimeout = timeoutMs; c.readTimeout = timeoutMs; c.instanceFollowRedirects = true
-        c.setRequestProperty("User-Agent", "CongCuMang/0.1")
+        c.setRequestProperty("User-Agent", "IPNetTools/0.1")
         try {
             val code = c.responseCode
             val stream = if (code < 400) c.inputStream else c.errorStream

@@ -1,4 +1,4 @@
-# Công cụ mạng (app Android)
+# IP Net Tools (app Android công cụ mạng)
 
 App dò mạng chạy hết trên điện thoại, không cần máy chủ. Lấy ý tưởng từ Fing và ping.eu.
 
